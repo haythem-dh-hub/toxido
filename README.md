@@ -2,6 +2,8 @@
 
 Luxury fragrance and men's accessories storefront built with Next.js App Router, TypeScript, and Tailwind CSS. Orders are Cash on Delivery for Tunisia.
 
+[![Architecture diagram of haythem-dh-hub/toxido](https://gitdiagram.com/haythem-dh-hub/toxido/diagram.png)](https://gitdiagram.com/haythem-dh-hub/toxido?utm_source=readme&utm_medium=picture)
+
 ## Current implementation and launch blockers
 
 - Home, catalog, product detail, search, cart, wishlist, and checkout routes are present. Cart and wishlist are browser-local; product detail, search, and cart controls use the shared catalog and commerce provider.
